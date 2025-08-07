@@ -36,6 +36,6 @@
     ]
   },
   "devDependencies": {
-    "vsce": "^1.85.1"
+    "vsce": "^1.103.1"
   }
 }
